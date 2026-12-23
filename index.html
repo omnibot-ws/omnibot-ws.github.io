@@ -11,170 +11,170 @@
 <meta property="og:url" content="https://omnibot-ws.github.io/">
 <meta property="og:image" content="https://omnibot-ws.github.io/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#c6c9cb">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 
 <div class="bar">
-  <a class="brand" href="#top">OmniBot 2027</a>
-  <nav aria-label="Main">
-    <a href="#overview">Overview</a>
-    <a href="#speakers">Speakers</a>
-    <a href="#topics">Topics</a>
-    <a href="#dates">Dates</a>
-    <a href="#submission">Submission</a>
-    <a href="#schedule">Schedule</a>
-    <a href="#organizers">Organizers</a>
-  </nav>
+  <div class="wrap">
+    <a class="brand" href="#top">OmniBot 2027</a>
+    <nav aria-label="Main">
+      <a href="#overview">Overview</a>
+      <a href="#topics">Topics</a>
+      <a href="#call">Call for papers</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#organizers">Organizers</a>
+    </nav>
+  </div>
 </div>
 
-<header id="top">
-  <div class="gel" id="gel">
-    <h1>OmniBot</h1>
-    <canvas aria-hidden="true"></canvas>
-  </div>
-  <div class="lead">
-    <p class="title">From Robot Vision to Multisensory Perception: Learning to See, Hear, Smell, Feel, and Act like Humans</p>
-    <div class="where">
-      <p>1st OmniBot Workshop at CVPR 2027<br>June 20 or 21, 2027, Seattle</p>
-      <a class="key" href="#submission">Submit a paper</a>
-    </div>
+<header>
+  <img src="img/hero.jpg" width="2200" height="990" alt="A robot gripper with tactile fingertips holding an egg" fetchpriority="high">
+  <div class="wrap">
+    <h1>From Robot Vision to Multisensory Perception</h1>
+    <p class="sub">Learning to See, Hear, Smell, Feel, and Act like Humans</p>
+    <p class="meta">CVPR 2027 Workshop<br>June 20 or 21, 2027, Seattle</p>
+    <p class="actions"><a class="btn light" href="#submit">Submit a paper</a><a class="btn line" href="#dates">Important dates</a></p>
   </div>
 </header>
 
 <main>
-  <section id="overview" class="gelbed">
-    <h2>Overview</h2>
-    <p class="abstract">Slipping grasps, jammed lids, and cups filling out of view are hard to observe with a camera. OmniBot asks how visual representations, video pre-training, and world models can learn from touch, force, audio, and smell.</p>
-    <ul class="senses">
-      <li><i data-relief="see"></i>See</li>
-      <li><i data-relief="hear"></i>Hear</li>
-      <li><i data-relief="smell"></i>Smell</li>
-      <li><i data-relief="feel"></i>Feel</li>
-      <li><i data-relief="act"></i>Act</li>
-    </ul>
-  </section>
-
-  <section id="speakers">
-    <h2>Invited speakers</h2>
-    <ul class="speakers">
-      <li><a href="https://ai.stanford.edu/~cbfinn/"><i data-relief="text" aria-hidden="true">CF</i><b>Chelsea Finn</b><span>Stanford University</span></a></li>
-      <li><a href="https://people.inf.ethz.ch/pomarc/"><i data-relief="text" aria-hidden="true">MP</i><b>Marc Pollefeys</b><span>ETH Zurich</span></a></li>
-      <li><a href="https://saurabhg.web.illinois.edu/"><i data-relief="text" aria-hidden="true">SG</i><b>Saurabh Gupta</b><span>UIUC</span></a></li>
-      <li><a href="http://www.linliang.net/"><i data-relief="text" aria-hidden="true">LL</i><b>Liang Lin</b><span>Sun Yat-sen University</span></a></li>
-      <li><a href="https://www.ias.informatik.tu-darmstadt.de/Member/JanPeters"><i data-relief="text" aria-hidden="true">JP</i><b>Jan Peters</b><span>TU Darmstadt</span></a></li>
-    </ul>
-  </section>
-
-  <section id="topics">
-    <h2>Topics</h2>
-    <ul class="topics">
-      <li><b>Cross-modal representation learning</b>Vision with touch, sound, and smell</li>
-      <li><b>Multisensory foundation models and VLAs</b>Touch, force, audio, proprioception</li>
-      <li><b>World models beyond future frames</b>Contact, dynamics, sound, material</li>
-      <li><b>Active perception, datasets, and evaluation</b>Next-best-touch, missing modalities, closed-loop tests</li>
-    </ul>
-  </section>
-
-  <section id="dates" class="dark">
-    <h2>Important dates</h2>
-    <div class="tracks">
-      <article>
-        <h3>Full papers</h3>
-        <time class="due" datetime="2027-03-06" data-relief="text">March 6</time>
-        <dl>
-          <div><dt>Notification</dt><dd>March 24, 2027</dd></div>
-          <div><dt>Author metadata</dt><dd>March 29, 2027</dd></div>
-          <div><dt>Camera-ready</dt><dd>April 23, 2027</dd></div>
-        </dl>
-      </article>
-      <article>
-        <h3>Extended abstracts</h3>
-        <time class="due" datetime="2027-04-17" data-relief="text">April 17</time>
-        <dl>
-          <div><dt>Notification</dt><dd>May 5, 2027</dd></div>
-          <div><dt>Camera-ready</dt><dd>May 20, 2027</dd></div>
-          <div><dt>Workshop</dt><dd>June 20 or 21, 2027</dd></div>
-        </dl>
-      </article>
+  <section id="overview">
+    <div class="wrap">
+      <h2>Overview</h2>
+      <p class="lede">Slipping grasps, jammed lids, and cups filling out of view are hard to observe with a camera. OmniBot asks how visual representations, video pre-training, and world models can learn from touch, force, audio, and smell.</p>
+      <ul class="senses">
+        <li><img src="img/see.jpg" width="520" height="520" alt="" loading="lazy">See</li>
+        <li><img src="img/hear.jpg" width="520" height="520" alt="" loading="lazy">Hear</li>
+        <li><img src="img/smell.jpg" width="520" height="520" alt="" loading="lazy">Smell</li>
+        <li><img src="img/feel.jpg" width="520" height="520" alt="" loading="lazy">Feel</li>
+        <li><img src="img/act.jpg" width="520" height="520" alt="" loading="lazy">Act</li>
+      </ul>
     </div>
-    <p class="note">All deadlines are AoE.</p>
   </section>
 
-  <section id="submission" class="gelbed">
-    <h2>Submission</h2>
-    <div class="submit">
-      <div>
-        <p class="mail"><a href="mailto:hanyi.zhang@liverpool.ac.uk">hanyi.zhang@liverpool.ac.uk</a></p>
-        <p class="keys">
-          <a class="key" href="mailto:hanyi.zhang@liverpool.ac.uk?subject=OmniBot%202027%2C%20full%20paper&amp;body=Title%3A%0AAuthors%20and%20affiliations%3A%0ACorresponding%20author%3A%0A">Email a full paper</a>
-          <a class="key" href="mailto:hanyi.zhang@liverpool.ac.uk?subject=OmniBot%202027%2C%20extended%20abstract&amp;body=Title%3A%0AAuthors%20and%20affiliations%3A%0ACorresponding%20author%3A%0A">Email an extended abstract</a>
+  <section id="topics" class="tint">
+    <div class="wrap">
+      <h2>Topics</h2>
+      <ul class="topics">
+        <li><h3>Cross-modal representation learning</h3>Vision with touch, sound, and smell</li>
+        <li><h3>Multisensory foundation models and VLAs</h3>Touch, force, audio, and proprioception</li>
+        <li><h3>World models beyond future frames</h3>Contact, dynamics, sound, and material</li>
+        <li><h3>Active perception, datasets, and evaluation</h3>Next-best-touch, missing modalities, and closed-loop tests</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="call">
+    <div class="wrap">
+      <h2>Call for papers</h2>
+      <div class="kinds">
+        <article>
+          <h3>Full papers</h3>
+          <p>5–8 pages, double-blind. Published in the CVPR 2027 workshop proceedings. Every author needs a complete OpenReview profile.</p>
+        </article>
+        <article>
+          <h3>Extended abstracts</h3>
+          <p>Up to 4 pages, non-archival. Work in progress, demos, datasets, negative results, position papers, and work under review elsewhere are welcome.</p>
+        </article>
+      </div>
+
+      <h3 id="dates">Important dates</h3>
+      <div class="scroll">
+        <table>
+          <thead><tr><th scope="col"></th><th scope="col">Full papers</th><th scope="col">Extended abstracts</th></tr></thead>
+          <tbody>
+            <tr class="due"><th scope="row">Submission</th><td>March 6<span class="y">, 2027</span></td><td>April 17<span class="y">, 2027</span></td></tr>
+            <tr><th scope="row">Notification</th><td>March 24<span class="y">, 2027</span></td><td>May 5<span class="y">, 2027</span></td></tr>
+            <tr><th scope="row">Author metadata</th><td>March 29<span class="y">, 2027</span></td><td></td></tr>
+            <tr><th scope="row">Camera-ready</th><td>April 23<span class="y">, 2027</span></td><td>May 20<span class="y">, 2027</span></td></tr>
+            <tr><th scope="row">Workshop</th><td colspan="2">June 20 or 21, 2027</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">All deadlines are Anywhere on Earth (AoE).</p>
+
+      <div class="submit" id="submit">
+        <div>
+          <h3>How to submit</h3>
+          <p>Send one PDF in <a href="https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines">CVPR 2027 format</a> to <a href="mailto:hanyi.zhang@liverpool.ac.uk">hanyi.zhang@liverpool.ac.uk</a>. Give the title, all authors, and affiliations in the email. Keep the PDF of a full paper anonymous.</p>
+        </div>
+        <p class="actions">
+          <a class="btn light" href="mailto:hanyi.zhang@liverpool.ac.uk?subject=OmniBot%202027%2C%20full%20paper&amp;body=Title%3A%0AAuthors%20and%20affiliations%3A%0ACorresponding%20author%3A%0A">Email a full paper</a>
+          <a class="btn line" href="mailto:hanyi.zhang@liverpool.ac.uk?subject=OmniBot%202027%2C%20extended%20abstract&amp;body=Title%3A%0AAuthors%20and%20affiliations%3A%0ACorresponding%20author%3A%0A">Email an extended abstract</a>
         </p>
       </div>
-      <p>Attach one PDF in <a href="https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines">CVPR 2027 format</a>. Give the title, all authors, and affiliations in the email.</p>
+      <p class="note">At most 10 submissions per author. Papers report failure modes and safety measures. Datasets document consent, anonymization, and licensing.</p>
     </div>
-    <div class="kinds">
-      <article>
-        <h3>Full papers</h3>
-        <p class="big">5–8 pages</p>
-        <p>Published in the CVPR 2027 workshop proceedings. Double-blind, so keep the PDF anonymous. Every author needs a complete OpenReview profile.</p>
-      </article>
-      <article>
-        <h3>Extended abstracts</h3>
-        <p class="big">Up to 4 pages</p>
-        <p>Non-archival. Work in progress, demos, datasets, negative results, position papers, and work under review elsewhere are welcome.</p>
-      </article>
+  </section>
+
+  <section id="speakers" class="tint">
+    <div class="wrap">
+      <h2>Invited speakers</h2>
+      <ul class="speakers">
+        <li><a href="https://ai.stanford.edu/~cbfinn/"><i aria-hidden="true">CF</i><b>Chelsea Finn</b>Stanford University</a></li>
+        <li><a href="https://people.inf.ethz.ch/pomarc/"><i aria-hidden="true">MP</i><b>Marc Pollefeys</b>ETH Zurich</a></li>
+        <li><a href="https://saurabhg.web.illinois.edu/"><i aria-hidden="true">SG</i><b>Saurabh Gupta</b>UIUC</a></li>
+        <li><a href="http://www.linliang.net/"><i aria-hidden="true">LL</i><b>Liang Lin</b>Sun Yat-sen University</a></li>
+        <li><a href="https://www.ias.informatik.tu-darmstadt.de/Member/JanPeters"><i aria-hidden="true">JP</i><b>Jan Peters</b>TU Darmstadt</a></li>
+      </ul>
     </div>
-    <p class="note">At most 10 submissions per author. Papers report failure modes and safety measures. Datasets document consent, anonymization, and licensing.</p>
   </section>
 
   <section id="schedule">
-    <h2>Schedule</h2>
-    <ol class="program">
-      <li><time>08:30–08:35</time><b>Opening remarks</b></li>
-      <li class="talk"><time>08:35–09:35</time><b>What vision sees</b><span>Invited talks 1–3</span></li>
-      <li><time>09:35–09:50</time><b>Spotlights</b><span>Contributed papers</span></li>
-      <li><time>09:50–10:50</time><b>Posters, live demos, and coffee</b></li>
-      <li class="talk"><time>10:50–11:30</time><b>What vision misses</b><span>Invited talks 4–5</span></li>
-      <li class="talk"><time>11:30–12:20</time><b>What comes after vision-language-action</b><span>Panel and debate</span></li>
-      <li><time>12:20–12:30</time><b>Best paper award and closing</b></li>
-    </ol>
-    <p class="note">Preliminary. In person, half day.</p>
+    <div class="wrap">
+      <h2>Schedule</h2>
+      <div class="scroll">
+        <table class="program">
+          <tbody>
+            <tr><th scope="row">08:30–08:35</th><td>Opening remarks</td><td></td></tr>
+            <tr class="talk"><th scope="row">08:35–09:35</th><td>What vision sees</td><td>Invited talks 1–3</td></tr>
+            <tr><th scope="row">09:35–09:50</th><td>Spotlights</td><td>Contributed papers</td></tr>
+            <tr><th scope="row">09:50–10:50</th><td>Posters, live demos, and coffee</td><td></td></tr>
+            <tr class="talk"><th scope="row">10:50–11:30</th><td>What vision misses</td><td>Invited talks 4–5</td></tr>
+            <tr class="talk"><th scope="row">11:30–12:20</th><td>What comes after vision-language-action</td><td>Panel and debate</td></tr>
+            <tr><th scope="row">12:20–12:30</th><td>Best paper award and closing</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Preliminary schedule. Half day, in person.</p>
+    </div>
   </section>
 
-  <section id="organizers">
-    <h2>Organizers</h2>
-    <ul class="people">
-      <li><b>Hanyi Zhang</b>University of Liverpool</li>
-      <li><b>Qi Shao</b>University of Liverpool</li>
-      <li><b>Baoru Huang</b>University of Liverpool</li>
-      <li><b>Anh Nguyen</b>University of Liverpool</li>
-      <li><b>Ngan Le</b>University of Arkansas</li>
-      <li><b>Jiawei Ma</b>City University of Hong Kong</li>
-      <li><b>Prakhar Kaushik</b>Johns Hopkins University</li>
-      <li><b>Kashu Yamazaki</b>Carnegie Mellon University</li>
-      <li><b>Duy Minh Ho Nguyen</b>Universität Stuttgart</li>
-      <li><b>Khoa Vo</b>University of Arkansas</li>
-      <li><b>Trong-Thang Pham</b>University of Arkansas</li>
-      <li><b>Zhaorui Tan</b>A*STAR</li>
-    </ul>
-    <p class="note">Previous workshops from the team: ActiVis at CVPR 2026, Foundation Models for Robotic Design at IROS 2025, LAMM at ACCV 2024.</p>
+  <section id="organizers" class="tint">
+    <div class="wrap">
+      <h2>Organizers</h2>
+      <ul class="people">
+        <li><b>Hanyi Zhang</b>University of Liverpool</li>
+        <li><b>Qi Shao</b>University of Liverpool</li>
+        <li><b>Baoru Huang</b>University of Liverpool</li>
+        <li><b>Anh Nguyen</b>University of Liverpool</li>
+        <li><b>Ngan Le</b>University of Arkansas</li>
+        <li><b>Jiawei Ma</b>City University of Hong Kong</li>
+        <li><b>Prakhar Kaushik</b>Johns Hopkins University</li>
+        <li><b>Kashu Yamazaki</b>Carnegie Mellon University</li>
+        <li><b>Duy Minh Ho Nguyen</b>Universität Stuttgart</li>
+        <li><b>Khoa Vo</b>University of Arkansas</li>
+        <li><b>Trong-Thang Pham</b>University of Arkansas</li>
+        <li><b>Zhaorui Tan</b>A*STAR</li>
+      </ul>
+      <p class="note">Previous workshops from the team: ActiVis at CVPR 2026, Foundation Models for Robotic Design at IROS 2025, LAMM at ACCV 2024.</p>
+    </div>
   </section>
 </main>
 
 <footer>
-  <b>OmniBot 2027</b>
-  <a href="mailto:hanyi.zhang@liverpool.ac.uk">Contact</a>
-  <a href="https://cvpr.thecvf.com/Conferences/2027">CVPR 2027</a>
-  <a href="https://github.com/omnibot-ws">GitHub</a>
+  <div class="wrap">
+    <p><b>OmniBot 2027</b><br>Workshop at CVPR 2027, Seattle</p>
+    <p><a href="mailto:hanyi.zhang@liverpool.ac.uk">Contact</a><a href="https://cvpr.thecvf.com/Conferences/2027">CVPR 2027</a><a href="https://github.com/omnibot-ws">GitHub</a></p>
+  </div>
 </footer>
 
-<script src="gel.js"></script>
-<script src="relief.js"></script>
 </body>
 </html>
