@@ -10,17 +10,23 @@ a { color: var(--link); text-underline-offset: .15em; text-decoration-thickness:
 :focus-visible { outline: 3px solid #5aa2ff; outline-offset: 2px; }
 ul { padding: 0; list-style: none; }
 
-header { display: flow-root; padding-top: 36px; background: var(--blue); color: #fff; }
-h1 { margin: 8px 0 12px; font-size: min(31px, 7.7vw); line-height: 1.18; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; }
+header { display: flow-root; padding-top: 20px; background: var(--blue); color: #fff; }
+header .wrap { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; }
+header .wrap div { display: contents; }
+header p, h1 { grid-column: 1 / -1; }
+header p { font-size: 16px; line-height: 1.45; }
+h1 { margin: 4px 0 8px; font-size: min(29px, 7.4vw); line-height: 1.16; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; }
 
 header p { text-wrap: balance; }
-.when { margin-top: 16px; }
-.cvpr { display: block; width: 260px; margin: 24px 0 -2px; }
+header .when { grid-column: 1; align-self: end; padding-bottom: 14px; font-size: min(16px, 4.25vw); font-weight: 600; }
+.when span { display: block; }
+.when i { display: none; }
+.cvpr { display: block; width: clamp(130px, 100vw - 210px, 180px); margin: 12px 0 0; }
 .cvpr img { display: block; width: 100%; height: auto; }
 
 nav { border-bottom: 1px solid var(--rule); }
 nav .wrap { display: flex; justify-content: space-between; }
-nav a { padding: 13px 0; font-size: min(15px, 4vw); line-height: 20px; color: var(--ink); text-decoration: none; }
+nav a { padding: 12px 0; font-size: min(15px, 4vw); line-height: 20px; color: var(--ink); text-decoration: none; }
 nav a:hover { color: var(--link); }
 
 section { padding-top: 36px; }
@@ -55,16 +61,19 @@ footer { margin-top: 44px; padding: 22px 0 32px; border-top: 1px solid var(--rul
 
 /* Tablet and desktop */
 @media (min-width: 700px) {
-  html { scroll-padding-top: 40px; }
+  html { scroll-padding-top: 32px; }
   .wrap { padding: 0 32px; }
-  header { padding-top: 64px; }
-  header .wrap { display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 24px; }
-  header .wrap div { padding-bottom: 60px; }
-  h1 { margin: 10px 0 14px; font-size: 34px; line-height: 1.14; }
-  .cvpr { width: 210px; }
+  header { padding-top: 30px; }
+  header .wrap { align-items: end; column-gap: 24px; }
+  header .wrap div { display: block; padding-bottom: 28px; }
+  header p { font-size: 17px; line-height: 1.55; }
+  header .when { margin-top: 6px; padding: 0; font-size: 17px; font-weight: 400; }
+  .when span, .when i { display: inline; font-style: normal; }
+  h1 { margin: 6px 0 8px; font-size: 32px; line-height: 1.14; }
+  .cvpr { width: 200px; }
   nav { position: sticky; top: 0; z-index: 1; background: #fff; }
   nav .wrap { justify-content: flex-start; gap: 32px; padding: 0 32px; }
-  nav a { padding: 15px 0; font-size: 16px; }
+  nav a { padding: 11px 0; font-size: 16px; }
   section { padding-top: 48px; }
   section:first-child { padding-top: 40px; }
   h2 { margin-bottom: 14px; font-size: 27px; }
@@ -80,7 +89,7 @@ footer { margin-top: 44px; padding: 22px 0 32px; border-top: 1px solid var(--rul
   footer { margin-top: 60px; }
 }
 @media (min-width: 880px) {
-  h1 { font-size: 42px; }
-  .cvpr { width: 300px; }
+  h1 { font-size: 38px; }
+  .cvpr { width: 260px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
