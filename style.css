@@ -18,10 +18,10 @@ header p { font-size: 16px; line-height: 1.45; }
 h1 { margin: 4px 0 8px; font-size: min(29px, 7.4vw); line-height: 1.16; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; }
 
 header p { text-wrap: balance; }
-header .when { grid-column: 1; align-self: end; padding-bottom: 14px; font-size: min(16px, 4.25vw); font-weight: 600; }
+header .when { grid-column: 1; align-self: center; padding-bottom: 8px; font-size: min(16px, 4.25vw); font-weight: 600; }
 .when span { display: block; }
 .when i { display: none; }
-.cvpr { display: block; width: clamp(130px, 100vw - 210px, 180px); margin: 12px 0 0; }
+.cvpr { display: block; width: clamp(130px, 100vw - 210px, 180px); margin: 10px 0 18px; }
 .cvpr img { display: block; width: 100%; height: auto; }
 
 nav { border-bottom: 1px solid var(--rule); }
@@ -64,13 +64,13 @@ footer { margin-top: 44px; padding: 22px 0 32px; border-top: 1px solid var(--rul
   html { scroll-padding-top: 32px; }
   .wrap { padding: 0 32px; }
   header { padding-top: 30px; }
-  header .wrap { align-items: end; column-gap: 24px; }
+  header .wrap { align-items: center; column-gap: 24px; }
   header .wrap div { display: block; padding-bottom: 28px; }
   header p { font-size: 17px; line-height: 1.55; }
   header .when { margin-top: 6px; padding: 0; font-size: 17px; font-weight: 400; }
   .when span, .when i { display: inline; font-style: normal; }
   h1 { margin: 6px 0 8px; font-size: 32px; line-height: 1.14; }
-  .cvpr { width: 200px; }
+  .cvpr { width: 200px; margin: 0 0 28px; }
   nav { position: sticky; top: 0; z-index: 1; background: #fff; }
   nav .wrap { justify-content: flex-start; gap: 32px; padding: 0 32px; }
   nav a { padding: 11px 0; font-size: 16px; }
