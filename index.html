@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#154f96">
 <link rel="icon" href="data:,">
 <link rel="preload" href="fonts/exo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3b37cd48">
+<link rel="stylesheet" href="style.css?v=6554b1ce">
 </head>
 <body>
 
@@ -41,8 +41,17 @@
 </nav>
 
 <main class="wrap">
-  <section>
-    <p>Slipping grasps, jammed lids, and cups filling out of view are hard to observe with a camera. OmniBot asks how visual representations, video pre-training, and world models can learn from touch, force, audio, and smell.</p>
+  <section id="overview">
+    <h2>Overview</h2>
+    <p>Vision can identify an object and language can specify intent, but neither directly reveals whether a grasp is slipping, a container is full, or a mechanism is jammed. Humans resolve such ambiguities by integrating sight, touch, force, sound, smell, and proprioception while acting.</p>
+    <p>Vision-language-action models inherit only the senses present in their pre-training data, primarily images and text. World models and large-scale video are reshaping embodied AI, but they still mostly predict future pixels rather than contact forces, dynamics, or sounds.</p>
+    <p>OmniBot brings multisensory robot learning to the CVPR community. Our central question is how vision-centric models can learn to see, hear, smell, feel, and act as one embodied system.</p>
+    <ul>
+      <li>Which representations should touch, audio, and smell share with vision?</li>
+      <li>Should world models also predict contact, force, and sound?</li>
+      <li>How can models remain functional when observations are missing, noisy, or conflicting?</li>
+      <li>When should a robot actively choose to look, touch, or listen?</li>
+    </ul>
   </section>
 
   <section id="papers">

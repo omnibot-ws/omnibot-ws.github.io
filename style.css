@@ -33,9 +33,9 @@ section { padding-top: 36px; }
 section p { text-wrap: pretty; }
 section:first-child { padding-top: 28px; }
 h2 { margin-bottom: 12px; font-size: 23px; line-height: 1.3; font-weight: 700; color: var(--blue); }
-#papers ul { padding-left: 1.1em; list-style: disc; }
-#papers li { padding: 2px 0; text-wrap: balance; }
-#papers p + p, #papers ul + p { margin-top: 14px; }
+#overview ul, #papers ul { padding-left: 1.1em; list-style: disc; }
+#overview li, #papers li { padding: 2px 0; text-wrap: balance; }
+#overview p + p, #overview ul, #papers p + p, #papers ul + p { margin-top: 14px; }
 #papers ul { margin-top: 4px; }
 .note { margin-top: 12px; font-size: 15px; color: var(--soft); }
 
